@@ -1,0 +1,34 @@
+{
+  "id": "Circle-to-Wave",
+  "width": 1080,
+  "height": 1920,
+  "fps": 30,
+  "frames": 300,
+  "scene": "press.mjs",
+  "sound": "silent",
+  "palette": {
+    "paper": "#eddcb4",
+    "ink": "#152a30",
+    "accent": "#ae391e"
+  },
+  "beats": [
+    {
+      "at": 0,
+      "copy": "A point turns.",
+      "action": "A red tracer moves on the circumference of a printed dial.",
+      "proof": 52
+    },
+    {
+      "at": 90,
+      "copy": "Follow its height.",
+      "action": "Lift the projection to a moving strip of graph paper.",
+      "proof": 143
+    },
+    {
+      "at": 195,
+      "copy": "A sine wave.",
+      "action": "The trace now records a complete period.",
+      "proof": 271
+    }
+  ]
+}

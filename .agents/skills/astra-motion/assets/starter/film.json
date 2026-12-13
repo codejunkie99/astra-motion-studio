@@ -1,0 +1,52 @@
+{
+  "id": "Astra-Motion",
+  "width": 1920,
+  "height": 1080,
+  "fps": 30,
+  "frames": 450,
+  "scene": "orbit.mjs",
+  "sound": "score",
+  "palette": {
+    "paper": "#F6F3EB",
+    "ink": "#101111",
+    "accent": "#f0441e",
+    "light": "#ffb573"
+  },
+  "beats": [
+    {
+      "at": 0,
+      "copy": "One\ncircle.",
+      "action": "A red point leads a single precise stroke.",
+      "proof": 42,
+      "cue": "glass pluck"
+    },
+    {
+      "at": 75,
+      "copy": "Repeat.",
+      "action": "The circle tips on its axis and fans out into 48 rings.",
+      "proof": 136,
+      "cue": "ratchet"
+    },
+    {
+      "at": 165,
+      "copy": "Twist.",
+      "action": "Turn the stack inside out. Keep the ring spacing visible.",
+      "proof": 218,
+      "cue": "sub and sweep"
+    },
+    {
+      "at": 255,
+      "copy": "Breathe.",
+      "action": "The hole in the coil opens around the word.",
+      "proof": 301,
+      "cue": "slow swell"
+    },
+    {
+      "at": 360,
+      "copy": "Astra Motion",
+      "action": "Contract the coil into a compact iris and set the wordmark.",
+      "proof": 422,
+      "cue": "resolve"
+    }
+  ]
+}

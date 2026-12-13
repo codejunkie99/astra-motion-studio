@@ -1,0 +1,92 @@
+[
+  {
+    "at": 0,
+    "proof": 63,
+    "copy": "Borrowed Dark",
+    "action": "A serif title crosses totality. A point of light defines the rim.",
+    "source": "Reconstruction",
+    "cue": "Low bowed fifth and intake",
+    "startSeconds": 0,
+    "endSeconds": 4.25
+  },
+  {
+    "at": 102,
+    "proof": 172,
+    "copy": "For a few minutes, stars appeared beside the Sun.",
+    "action": "Match the black disc to a restored eclipse photograph. Reveal the archive in a vertical gate.",
+    "source": "ESO, NASA",
+    "cue": "Shutter and glass",
+    "startSeconds": 4.25,
+    "endSeconds": 9.25
+  },
+  {
+    "at": 222,
+    "proof": 304,
+    "copy": "In Sobral, a camera caught seven stars.",
+    "action": "A paper edge uncovers a negative. Magnify the two marked images on the plate.",
+    "source": "Plate 1 and section 16",
+    "cue": "Dry sheet, two pins",
+    "startSeconds": 9.25,
+    "endSeconds": 14.25
+  },
+  {
+    "at": 342,
+    "proof": 416,
+    "copy": "In July, they photographed the same stars at night.",
+    "action": "Two diagrams of the same field converge, with the eclipse position shown in red.",
+    "source": "Section 16",
+    "cue": "Seven rising harmonics",
+    "startSeconds": 14.25,
+    "endSeconds": 19.25
+  },
+  {
+    "at": 462,
+    "proof": 527,
+    "copy": "The positions did not match.",
+    "action": "The viewer looks into the optical comparator and finds two offset marks.",
+    "source": "Section 19, shift exaggerated",
+    "cue": "Click, then a breath",
+    "startSeconds": 19.25,
+    "endSeconds": 23.25
+  },
+  {
+    "at": 558,
+    "proof": 662,
+    "copy": "The Sun’s gravity bent the light.",
+    "action": "A pulse grazes the Sun. Project its arrival direction backwards to an apparent position.",
+    "source": "NASA, diagram exaggerated",
+    "cue": "Moving point and bending pitch",
+    "startSeconds": 23.25,
+    "endSeconds": 29.25
+  },
+  {
+    "at": 702,
+    "proof": 793,
+    "copy": "At the Sun’s edge",
+    "action": "Compare Einstein’s prediction to the Sobral four-inch estimate, in arcseconds.",
+    "source": "Dyson et al. pp. 291, 330–331",
+    "cue": "Calibrated ticks",
+    "startSeconds": 29.25,
+    "endSeconds": 34.5
+  },
+  {
+    "at": 828,
+    "proof": 902,
+    "copy": "The stars stayed put. Their light took a turn.",
+    "action": "Return to totality. One ray escapes the corona.",
+    "source": "Interpretation",
+    "cue": "Return to first motif",
+    "startSeconds": 34.5,
+    "endSeconds": 39
+  },
+  {
+    "at": 936,
+    "proof": 998,
+    "copy": "Borrowed Dark",
+    "action": "Hold sources and image credits.",
+    "source": "Credits",
+    "cue": "Release",
+    "startSeconds": 39,
+    "endSeconds": 44
+  }
+]

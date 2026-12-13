@@ -1,0 +1,64 @@
+{
+  "frames": 450,
+  "max_step_8bit": 188.441,
+  "mean_step_8bit": 3.534,
+  "luma_range": [
+    32.07,
+    238.68
+  ],
+  "holds_and_black": [
+    "lavfi.freezedetect.freeze_start: 12.8333"
+  ],
+  "integrated_lufs": -14.9,
+  "true_peak_dbtp": -4.9,
+  "video": "h264",
+  "size": [
+    1920,
+    1080
+  ],
+  "fps": 30.0,
+  "seconds": 15.0,
+  "pixel_format": "yuv420p",
+  "audio": "aac",
+  "audio_seconds": 15.0,
+  "sample_rate": 48000,
+  "channels": 2,
+  "fast_start": true,
+  "checks": {
+    "size": true,
+    "rate": true,
+    "duration": true,
+    "frame_count": true,
+    "h264_420": true,
+    "front_index": true,
+    "picture_changes": true,
+    "mix_format": true,
+    "audio_sync": true,
+    "signal": true
+  },
+  "review": [
+    "Inspect type, content and cut continuity. Frame indices are zero-based.",
+    "Compare holds and dark intervals against the plan."
+  ],
+  "review_frames": [
+    0,
+    42,
+    74,
+    75,
+    76,
+    136,
+    164,
+    165,
+    166,
+    218,
+    254,
+    255,
+    256,
+    301,
+    359,
+    360,
+    361,
+    422,
+    449
+  ]
+}

@@ -1,0 +1,26 @@
+[
+  {
+    "at": 0,
+    "copy": "A point turns.",
+    "action": "A red tracer moves on the circumference of a printed dial.",
+    "proof": 52,
+    "startSeconds": 0,
+    "endSeconds": 3
+  },
+  {
+    "at": 90,
+    "copy": "Follow its height.",
+    "action": "Lift the projection to a moving strip of graph paper.",
+    "proof": 143,
+    "startSeconds": 3,
+    "endSeconds": 6.5
+  },
+  {
+    "at": 195,
+    "copy": "A sine wave.",
+    "action": "The trace now records a complete period.",
+    "proof": 271,
+    "startSeconds": 6.5,
+    "endSeconds": 10
+  }
+]

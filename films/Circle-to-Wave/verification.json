@@ -1,0 +1,51 @@
+{
+  "frames": 300,
+  "max_step_8bit": 1.443,
+  "mean_step_8bit": 0.264,
+  "luma_range": [
+    218.35,
+    222.29
+  ],
+  "holds_and_black": [],
+  "integrated_lufs": null,
+  "true_peak_dbtp": null,
+  "video": "h264",
+  "size": [
+    1080,
+    1920
+  ],
+  "fps": 30.0,
+  "seconds": 10.0,
+  "pixel_format": "yuv420p",
+  "audio": null,
+  "audio_seconds": null,
+  "sample_rate": null,
+  "channels": null,
+  "fast_start": true,
+  "checks": {
+    "size": true,
+    "rate": true,
+    "duration": true,
+    "frame_count": true,
+    "h264_420": true,
+    "front_index": true,
+    "picture_changes": true,
+    "silent": true
+  },
+  "review": [
+    "Inspect type, content and cut continuity. Frame indices are zero-based."
+  ],
+  "review_frames": [
+    0,
+    52,
+    89,
+    90,
+    91,
+    143,
+    194,
+    195,
+    196,
+    271,
+    299
+  ]
+}

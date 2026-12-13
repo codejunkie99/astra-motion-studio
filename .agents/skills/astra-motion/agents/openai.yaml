@@ -1,0 +1,4 @@
+interface:
+  display_name: "Astra Motion"
+  short_description: "Design and render original films with GPT-6.3 Astra"
+  default_prompt: "Use $astra-motion to design an original 15-second motion piece, render it and review the encoded frames."

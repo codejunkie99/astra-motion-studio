@@ -1,0 +1,15 @@
+#!/bin/sh
+set -eu
+root=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+case "${1-}" in
+  --help|-h)
+    printf '%s\n' 'Usage: ./astra "A motion graphics brief"' 'Starts Codex with gpt-6.3-astra and this project skill. No fallback.'
+    exit 0 ;;
+esac
+if [ "$#" -ne 1 ] || [ -z "$1" ]; then
+  printf '%s\n' 'Supply the entire brief as one quoted argument. Run ./astra --help for usage.' >&2
+  exit 2
+fi
+test -r "$root/.agents/skills/astra-motion/SKILL.md" || { echo 'Missing Astra Motion skill' >&2; exit 1; }
+exec codex --cd "$root" --model gpt-6.3-astra 'Use $astra-motion in this session. Use GPT-6.3 Astra only, without model delegation or generation services. Brief follows.
+'"$1"

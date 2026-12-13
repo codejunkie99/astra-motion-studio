@@ -1,0 +1,47 @@
+[
+  {
+    "at": 0,
+    "copy": "One\ncircle.",
+    "action": "A red point leads a single precise stroke.",
+    "proof": 42,
+    "cue": "glass pluck",
+    "startSeconds": 0,
+    "endSeconds": 2.5
+  },
+  {
+    "at": 75,
+    "copy": "Repeat.",
+    "action": "The circle tips on its axis and fans out into 48 rings.",
+    "proof": 136,
+    "cue": "ratchet",
+    "startSeconds": 2.5,
+    "endSeconds": 5.5
+  },
+  {
+    "at": 165,
+    "copy": "Twist.",
+    "action": "Turn the stack inside out. Keep the ring spacing visible.",
+    "proof": 218,
+    "cue": "sub and sweep",
+    "startSeconds": 5.5,
+    "endSeconds": 8.5
+  },
+  {
+    "at": 255,
+    "copy": "Breathe.",
+    "action": "The hole in the coil opens around the word.",
+    "proof": 301,
+    "cue": "slow swell",
+    "startSeconds": 8.5,
+    "endSeconds": 12
+  },
+  {
+    "at": 360,
+    "copy": "Astra Motion",
+    "action": "Contract the coil into a compact iris and set the wordmark.",
+    "proof": 422,
+    "cue": "resolve",
+    "startSeconds": 12,
+    "endSeconds": 15
+  }
+]

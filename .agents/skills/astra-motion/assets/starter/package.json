@@ -1,0 +1,19 @@
+{
+  "name": "astra-motion-film",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "proof": "node render.mjs proof",
+    "render": "node render.mjs render",
+    "verify": "node render.mjs verify",
+    "test": "node --test tests.mjs"
+  },
+  "dependencies": {
+    "@fontsource/ibm-plex-mono": "5.3.2",
+    "@fontsource/inter-tight": "5.3.1",
+    "@napi-rs/canvas": "1.2.1"
+  }
+}
